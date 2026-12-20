@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.spike</groupId>
+    <artifactId>java_opengl</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+        <lwjgl.version>3.4.3</lwjgl.version>
+        <lwjgl.dir>${project.basedir}/libs/lwjgl-3.4.3</lwjgl.dir>
+
+    </properties>
+
+    <dependencies>
+        <!-- Core LWJGL -->
+        <dependency>
+            <groupId>org.lwjgl</groupId>
+            <artifactId>lwjgl</artifactId>
+            <version>${lwjgl.version}</version>
+            <scope>system</scope>
+            <systemPath>${lwjgl.dir}/lwjgl/lwjgl.jar</systemPath>
+        </dependency>
+        <dependency>
+            <groupId>org.lwjgl</groupId>
+            <artifactId>lwjgl-natives</artifactId>
+            <version>${lwjgl.version}</version>
+            <scope>system</scope>
+            <systemPath>${lwjgl.dir}/lwjgl/lwjgl-natives-windows.jar</systemPath>
+        </dependency>
+
+        <!-- GLFW -->
+        <dependency>
+            <groupId>org.lwjgl</groupId>
+            <artifactId>lwjgl-glfw</artifactId>
+            <version>${lwjgl.version}</version>
+            <scope>system</scope>
+            <systemPath>${lwjgl.dir}/lwjgl-glfw/lwjgl-glfw.jar</systemPath>
+        </dependency>
+        <dependency>
+            <groupId>org.lwjgl</groupId>
+            <artifactId>lwjgl-glfw-natives</artifactId>
+            <version>${lwjgl.version}</version>
+            <scope>system</scope>
+            <systemPath>${lwjgl.dir}/lwjgl-glfw/lwjgl-glfw-natives-windows.jar</systemPath>
+        </dependency>
+
+        <!-- OpenGL -->
+        <dependency>
+            <groupId>org.lwjgl</groupId>
+            <artifactId>lwjgl-opengl</artifactId>
+            <version>${lwjgl.version}</version>
+            <scope>system</scope>
+            <systemPath>${lwjgl.dir}/lwjgl-opengl/lwjgl-opengl.jar</systemPath>
+        </dependency>
+        <dependency>
+            <groupId>org.lwjgl</groupId>
+            <artifactId>lwjgl-opengl-natives</artifactId>
+            <version>${lwjgl.version}</version>
+            <scope>system</scope>
+            <systemPath>${lwjgl.dir}/lwjgl-opengl/lwjgl-opengl-natives-windows.jar</systemPath>
+        </dependency>
+
+        <!-- OpenCL -->
+        <dependency>
+            <groupId>org.lwjgl</groupId>
+            <artifactId>lwjgl-opencl</artifactId>
+            <version>${lwjgl.version}</version>
+            <scope>system</scope>
+            <systemPath>${lwjgl.dir}/lwjgl-opencl/lwjgl-opencl.jar</systemPath>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.5.0</version>
+                <configuration>
+                    <mainClass>com.spike.lwjgl.Ripple</mainClass>
+                    <!-- Required so exec:java includes <scope>system</scope> JARs on the classpath -->
+                    <includeSystemScope>true</includeSystemScope>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>
