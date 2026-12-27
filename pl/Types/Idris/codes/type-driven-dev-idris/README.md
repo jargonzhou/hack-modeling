@@ -21,10 +21,12 @@ Bye bye
 - Idris 2
   - [Type Driven Development with Idris: Updates Required](https://idris2.readthedocs.io/en/latest/typedd/typedd.html)
 ```shell
-✗ idris2
+$ idris2 --version
+Idris 2, version 0.8.0-0f3cee3f0
+$ idris2 
      ____    __     _         ___
     /  _/___/ /____(_)____   |__ \
-    / // __  / ___/ / ___/   __/ /     Version 0.7.0-e0b9a027e
+    / // __  / ___/ / ___/   __/ /     Version 0.8.0-0f3cee3f0
   _/ // /_/ / /  / (__  )   / __/      https://www.idris-lang.org
  /___/\__,_/_/  /_/____/   /____/      Type :? for help
 
@@ -36,4 +38,6 @@ Main> main
 MkIO (prim__putStr "Hello, Idris World!\n")
 Main> :exec main
 Hello, Idris World!
+Main> :quit
+Bye for now!
 ```
