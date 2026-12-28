@@ -1,4 +1,0 @@
-(executable
- (public_name lexer_parser)
- (name main)
- (libraries lexer_parser))

@@ -1,3 +1,0 @@
-(test
- (name test_ch04)
- (libraries ch04))

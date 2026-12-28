@@ -1,5 +1,0 @@
-(executable
- (public_name ch01)
- (name main)
- (libraries base stdio ch01)
- (modes byte exe))
