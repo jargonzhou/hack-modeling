@@ -10,7 +10,7 @@
 * [Prolog](./Prolog/Prolog.md): logic programming.
 * [Python](https://github.com/jargonzhou/learning-python): Python is a programming language that lets you work quickly and integrate systems more effectively.
 * [Scala](https://github.com/jargonzhou/learning-scala): SCAlable LAnguage.
-* Types
+* [Types](./Types/README.md): Type Systems.
 * [Zig](./Zig/README.md): Zig is a general-purpose programming language and toolchain for maintaining **robust**, **optimal** and **reusable** software.
 
 # See Also

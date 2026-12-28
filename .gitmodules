@@ -28,3 +28,6 @@
 [submodule "pl/Tools"]
 	path = pl/Tools
 	url = https://github.com/jargonzhou/pl-tools.git
+[submodule "pl/Types"]
+	path = pl/Types
+	url = https://github.com/jargonzhou/grokking-type-systems
